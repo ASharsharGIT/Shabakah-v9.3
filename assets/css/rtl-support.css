@@ -419,7 +419,7 @@ html[dir="rtl"] body.service-detail-page--services .service-detail-grid,
 html[dir="rtl"] body.service-detail-page--solutions .service-detail-grid,
 body.rtl.service-detail-page--services .service-detail-grid,
 body.rtl.service-detail-page--solutions .service-detail-grid {
-    gap: var(--space-4xl);
+    gap: var(--space-2xl);
 }
 
 html[dir="rtl"] .service-detail-grid.reverse > *,

@@ -836,7 +836,7 @@ body.service-detail-page--services .service-detail-section > .container {
 .service-detail-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: var(--space-4xl);
+    gap: var(--space-2xl);
     align-items: center;
 }
 
